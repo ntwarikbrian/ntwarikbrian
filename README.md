@@ -2,9 +2,9 @@
 
 Yoo, I am **NTWARI K. Brian** 👋
 
-I build backends, AI models, and user experiences people actually enjoy.
+Am senior software engineer building technology that matter’s "Powerful systems, Talented designer in user experience with design, and user experiences people actually enjoy.
 
-Backend engineer based in Kigali, Rwanda. Currently deep in architecture design, distributed systems, and shipping services that don't fall over.
+Senior engineer based in Kigali, Rwanda. Currently deep in architecture design, distributed systems, and shipping services that don't fall over.
 
 ### What I'm working with
 
